@@ -1,0 +1,1 @@
+import{t as e}from"./mastodonEnhance.Dc9Nrtlt.js";document.addEventListener(`astro:page-load`,()=>{e()});

@@ -1,1 +1,0 @@
-import{n as e,t}from"./artalkEnhance.fNze4Tn8.js";document.addEventListener(`astro:page-load`,()=>{e(),t()});
